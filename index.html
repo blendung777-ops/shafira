@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday My Princess ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Love -->
+    <div id="hearts"></div>
+
+    <!-- Music -->
+    <audio id="music" loop>
+        <source src="music/you.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Cover -->
+    <section class="page active" id="cover">
+
+        <div class="card">
+
+            <h1>Happy Birthday ❤️</h1>
+
+            <h2>My Beautiful Princess</h2>
+
+            <p>
+                Today is all about you ✨
+            </p>
+
+            <button id="openBtn">
+                Open My Gift 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Envelope -->
+    <section class="page" id="envelopePage">
+
+        <div class="envelope">
+
+            <div class="top"></div>
+
+            <div class="letter">
+
+                <h2>For You ❤️</h2>
+
+                <p>
+                    Tap this letter
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Letter -->
+    <section class="page" id="letterPage">
+
+        <div class="letterBox">
+
+            <h1>My Love ❤️</h1>
+
+            <p id="typing"></p>
+
+            <button id="nextBtn">
+                Continue 💕
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Cake -->
+    <section class="page" id="cakePage">
+
+        <h1>Make A Wish 🎂</h1>
+
+        <img src="images/Adobe Express - file (4).png" class="cake">
+
+        <p>Swipe the cake ➜</p>
+
+    </section>
+
+    <!-- Gallery -->
+    <section class="page" id="galleryPage">
+
+        <h1>Our Memories 📸</h1>
+
+        <div class="slider">
+
+            <img src="images/1784515410223.jpg" class="slide active">
+            <img src="images/1784515662574.jpg" class="slide">
+            <img src="images/1784522508315.jpg" class="slide">
+            <img src="images/IMG-20260418-WA0045.jpg" class="slide">
+
+        </div>
+
+        <button id="finishBtn">
+            Last Page ❤️
+        </button>
+
+    </section>
+
+    <!-- Final -->
+    <section class="page" id="finalPage">
+
+        <div class="card">
+
+            <h1>I Love You ❤️</h1>
+
+            <p>
+
+                Happy Birthday to the most wonderful woman in my life.
+
+                Thank you for always making me smile.
+
+                I hope every dream you have comes true.
+
+                Stay healthy.
+
+                Stay happy.
+
+                I will always be proud of you.
+
+                Forever with you ❤️
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+<video autoplay muted loop playsinline id="bgVideo">
+    <source src="music/background.mp4" type="video/mp4">
+</video>
+</html>

@@ -1,0 +1,282 @@
+#bgVideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background-image:url("images/1040ba305185c0f39dc573de01aef557.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    overflow:hidden;
+    color:#fff;
+}/* ===========================
+   PAGE
+=========================== */
+
+.page{
+    position:absolute;
+    inset:0;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:25px;
+    animation:fade .8s;
+}
+
+.page.active{
+    display:flex;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+    width:90%;
+    max-width:420px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:55px;
+    margin-bottom:15px;
+    text-shadow:0 0 15px rgba(255,255,255,.7);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:#ff4d94;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:#ff2677;
+}
+
+/* ===========================
+   ENVELOPE
+=========================== */
+
+.envelope{
+    width:320px;
+    height:220px;
+    background:#ff8fbd;
+    position:relative;
+    border-radius:10px;
+    cursor:pointer;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.top{
+    position:absolute;
+    width:100%;
+    height:110px;
+    background:#ff6ea7;
+    clip-path:polygon(0 0,100% 0,50% 100%);
+    transition:.6s;
+}
+
+.letter{
+    position:absolute;
+    width:88%;
+    height:165px;
+    background:white;
+    color:#444;
+    left:50%;
+    top:20px;
+    transform:translateX(-50%);
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    transition:.6s;
+}
+
+.envelope:hover .top{
+    transform:rotateX(180deg);
+}
+
+.envelope:hover .letter{
+    top:-80px;
+}
+
+/* ===========================
+   LETTER
+=========================== */
+
+.letterBox{
+    width:90%;
+    max-width:700px;
+    background:white;
+    color:#333;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+/* ===========================
+   CAKE
+=========================== */
+
+.cake{
+    width:240px;
+    margin:30px 0;
+    filter:drop-shadow(0 10px 25px rgba(0,0,0,.3));
+    animation:float 2s infinite;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* ===========================
+   SLIDER
+=========================== */
+
+.slider{
+    position:relative;
+    width:90%;
+    max-width:420px;
+    height:500px;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:1s;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+/* ===========================
+   HEART
+=========================== */
+
+#hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    color:#ff2d75;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-10vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+
+/* ===========================
+   CONFETTI
+=========================== */
+
+#confetti{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+h1{
+    font-size:42px;
+}
+
+.card{
+    padding:25px;
+}
+
+.slider{
+    height:420px;
+}
+
+.cake{
+    width:180px;
+}
+
+button{
+    font-size:15px;
+}
+
+}
